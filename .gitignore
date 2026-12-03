@@ -1,0 +1,13 @@
+# Image files only. Keep vault notes, prompts and other project files out.
+/*
+!/.gitignore
+!/Images/
+/Images/*
+!/Images/Races/
+/Images/Races/*
+!/Images/Races/*.png
+!/Images/Races/*.jpg
+!/Images/Races/*.jpeg
+!/Images/Races/*.webp
+!/Images/Races/*.svg
+!/Images/Races/*.avif
