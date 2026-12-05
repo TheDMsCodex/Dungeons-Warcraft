@@ -6,6 +6,7 @@ Published image assets for The DM's Codex Dungeons & Warcraft project. These dir
 
 | Asset | File | Direct image |
 |---|---|---|
+| Inner-cover castle — v3, transparent vignette | [Inner cover](<Images/Covers/Inner Cover Castle - Painterly v3.png>) | [Raw PNG](https://raw.githubusercontent.com/TheDMsCodex/Dungeons-Warcraft/main/Images/Covers/Inner%20Cover%20Castle%20-%20Painterly%20v3.png) |
 | Moonlit Night Elf cover / style reference | [Cover](<Images/Covers/Moonlit Night Elf Ranger- Front cover.png>) | [Raw PNG](https://raw.githubusercontent.com/TheDMsCodex/Dungeons-Warcraft/main/Images/Covers/Moonlit%20Night%20Elf%20Ranger-%20Front%20cover.png) |
 | Sunset watchtower / environment style reference | [Environment](<Images/Environments/Golden Watchtower at Sunset.png>) | [Raw PNG](https://raw.githubusercontent.com/TheDMsCodex/Dungeons-Warcraft/main/Images/Environments/Golden%20Watchtower%20at%20Sunset.png) |
 | Existing project logo | [Logo](Images/Logo.png) | [Raw PNG](https://raw.githubusercontent.com/TheDMsCodex/Dungeons-Warcraft/main/Images/Logo.png) |
