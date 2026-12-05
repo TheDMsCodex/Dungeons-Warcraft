@@ -6,6 +6,9 @@ Published image assets for The DM's Codex Dungeons & Warcraft project. These dir
 
 | Asset | File | Direct image |
 |---|---|---|
+| Night Elf — selected character | [Character](<Images/Races/Characters/Night Elf.png>) | [Raw PNG](https://raw.githubusercontent.com/TheDMsCodex/Dungeons-Warcraft/main/Images/Races/Characters/Night%20Elf.png) |
+| Orc — selected character | [Character](<Images/Races/Characters/Orc.png>) | [Raw PNG](https://raw.githubusercontent.com/TheDMsCodex/Dungeons-Warcraft/main/Images/Races/Characters/Orc.png) |
+| Pandaren — selected character | [Character](<Images/Races/Characters/Pandaren.png>) | [Raw PNG](https://raw.githubusercontent.com/TheDMsCodex/Dungeons-Warcraft/main/Images/Races/Characters/Pandaren.png) |
 | Inner-cover castle — v3, transparent vignette | [Inner cover](<Images/Covers/Inner Cover Castle - Painterly v3.png>) | [Raw PNG](https://raw.githubusercontent.com/TheDMsCodex/Dungeons-Warcraft/main/Images/Covers/Inner%20Cover%20Castle%20-%20Painterly%20v3.png) |
 | Moonlit Night Elf cover / style reference | [Cover](<Images/Covers/Moonlit Night Elf Ranger- Front cover.png>) | [Raw PNG](https://raw.githubusercontent.com/TheDMsCodex/Dungeons-Warcraft/main/Images/Covers/Moonlit%20Night%20Elf%20Ranger-%20Front%20cover.png) |
 | Sunset watchtower / environment style reference | [Environment](<Images/Environments/Golden Watchtower at Sunset.png>) | [Raw PNG](https://raw.githubusercontent.com/TheDMsCodex/Dungeons-Warcraft/main/Images/Environments/Golden%20Watchtower%20at%20Sunset.png) |
@@ -17,6 +20,7 @@ Published image assets for The DM's Codex Dungeons & Warcraft project. These dir
 - Images/Covers — accepted cover illustrations.
 - Images/Environments — accepted environments and landscapes.
 - Images/Races — accepted species illustration exports when explicitly published.
+- Images/Races/Characters — the current user-selected Night Elf, Orc and Pandaren character images.
 - Images/Branding — new branding exports; existing logo paths above remain unchanged.
 
 Use descriptive filenames. Once a file is used by a published brew, keep its path stable. Publish a separately named revision when a new version is accepted; check affected brews before retiring a URL. User curation determines what is accepted and published.
