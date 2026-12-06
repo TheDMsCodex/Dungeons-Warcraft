@@ -6,6 +6,7 @@ Published image assets for The DM's Codex Dungeons & Warcraft project. These dir
 
 | Asset | File | Direct image |
 |---|---|---|
+| Warrior — Night Elf, Orc and Pandaren battle at night | [Class illustration](<Images/Classes/Warrior - Night Elf Orc Pandaren Battle v3 - Night.png>) | [Raw PNG](https://raw.githubusercontent.com/TheDMsCodex/Dungeons-Warcraft/main/Images/Classes/Warrior%20-%20Night%20Elf%20Orc%20Pandaren%20Battle%20v3%20-%20Night.png) |
 | Night Elf — selected character | [Character](<Images/Races/Characters/Night Elf.png>) | [Raw PNG](https://raw.githubusercontent.com/TheDMsCodex/Dungeons-Warcraft/main/Images/Races/Characters/Night%20Elf.png) |
 | Orc — selected character | [Character](<Images/Races/Characters/Orc.png>) | [Raw PNG](https://raw.githubusercontent.com/TheDMsCodex/Dungeons-Warcraft/main/Images/Races/Characters/Orc.png) |
 | Pandaren — selected character | [Character](<Images/Races/Characters/Pandaren.png>) | [Raw PNG](https://raw.githubusercontent.com/TheDMsCodex/Dungeons-Warcraft/main/Images/Races/Characters/Pandaren.png) |
@@ -19,6 +20,7 @@ Published image assets for The DM's Codex Dungeons & Warcraft project. These dir
 
 - Images/Covers — accepted cover illustrations.
 - Images/Environments — accepted environments and landscapes.
+- Images/Classes — accepted class illustrations and battle scenes.
 - Images/Races — accepted species illustration exports when explicitly published.
 - Images/Races/Characters — the current user-selected Night Elf, Orc and Pandaren character images.
 - Images/Branding — new branding exports; existing logo paths above remain unchanged.
