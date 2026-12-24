@@ -12,6 +12,7 @@ Published image assets for The DM's Codex Dungeons & Warcraft project. These dir
 | Orc — selected character | [Character](<Images/Races/Characters/Orc.png>) | [Raw PNG](https://raw.githubusercontent.com/TheDMsCodex/Dungeons-Warcraft/main/Images/Races/Characters/Orc.png) |
 | Pandaren — selected character | [Character](<Images/Races/Characters/Pandaren.png>) | [Raw PNG](https://raw.githubusercontent.com/TheDMsCodex/Dungeons-Warcraft/main/Images/Races/Characters/Pandaren.png) |
 | Troll — selected character | [Character](<Images/Races/Characters/Troll.png>) | [Raw PNG](https://raw.githubusercontent.com/TheDMsCodex/Dungeons-Warcraft/main/Images/Races/Characters/Troll.png) |
+| Tauren — selected character | [Character](<Images/Races/Characters/Tauren.png>) | [Raw PNG](https://raw.githubusercontent.com/TheDMsCodex/Dungeons-Warcraft/main/Images/Races/Characters/Tauren.png) |
 | Inner-cover castle — v3, transparent vignette | [Inner cover](<Images/Covers/Inner Cover Castle - Painterly v3.png>) | [Raw PNG](https://raw.githubusercontent.com/TheDMsCodex/Dungeons-Warcraft/main/Images/Covers/Inner%20Cover%20Castle%20-%20Painterly%20v3.png) |
 | Moonlit Night Elf cover / style reference | [Cover](<Images/Covers/Moonlit Night Elf Ranger- Front cover.png>) | [Raw PNG](https://raw.githubusercontent.com/TheDMsCodex/Dungeons-Warcraft/main/Images/Covers/Moonlit%20Night%20Elf%20Ranger-%20Front%20cover.png) |
 | Sunset watchtower / environment style reference | [Environment](<Images/Environments/Golden Watchtower at Sunset.png>) | [Raw PNG](https://raw.githubusercontent.com/TheDMsCodex/Dungeons-Warcraft/main/Images/Environments/Golden%20Watchtower%20at%20Sunset.png) |
@@ -24,7 +25,7 @@ Published image assets for The DM's Codex Dungeons & Warcraft project. These dir
 - Images/Environments — accepted environments and landscapes.
 - Images/Classes — accepted class illustrations and battle scenes.
 - Images/Races — accepted species illustration exports when explicitly published.
-- Images/Races/Characters — user-selected race character images, including Night Elf, Orc, Pandaren and Troll.
+- Images/Races/Characters — user-selected race character images, including Night Elf, Orc, Pandaren, Troll and Tauren.
 - Images/Branding — new branding exports; existing logo paths above remain unchanged.
 
 Use descriptive filenames. Once a file is used by a published brew, keep its path stable. Publish a separately named revision when a new version is accepted; check affected brews before retiring a URL. User curation determines what is accepted and published.
