@@ -6,6 +6,10 @@ Published image assets for The DM's Codex Dungeons & Warcraft project. These dir
 
 | Asset | File | Direct image |
 |---|---|---|
+| Shaman — selected class illustration | [Class illustration](Images/Classes/Shaman.png) | [Raw PNG](https://raw.githubusercontent.com/TheDMsCodex/Dungeons-Warcraft/main/Images/Classes/Shaman.png) |
+| Earth Elemental companion | [Companion](<Images/Monsters/earth elemental companion.png>) | [Raw PNG](https://raw.githubusercontent.com/TheDMsCodex/Dungeons-Warcraft/main/Images/Monsters/earth%20elemental%20companion.png) |
+| Fire Elemental companion | [Companion](<Images/Monsters/Fire elemental companion.png>) | [Raw PNG](https://raw.githubusercontent.com/TheDMsCodex/Dungeons-Warcraft/main/Images/Monsters/Fire%20elemental%20companion.png) |
+| Storm Elemental companion | [Companion](<Images/Monsters/Storm elemental companion.png>) | [Raw PNG](https://raw.githubusercontent.com/TheDMsCodex/Dungeons-Warcraft/main/Images/Monsters/Storm%20elemental%20companion.png) |
 | Warrior battle tapestry — flat colours | [Tapestry](<Images/Classes/Warrior - Battle Tapestry v2 - Flat Colours.png>) | [Raw PNG](https://raw.githubusercontent.com/TheDMsCodex/Dungeons-Warcraft/main/Images/Classes/Warrior%20-%20Battle%20Tapestry%20v2%20-%20Flat%20Colours.png) |
 | Warrior — Night Elf, Orc and Pandaren battle at night | [Class illustration](<Images/Classes/Warrior - Night Elf Orc Pandaren Battle v3 - Night.png>) | [Raw PNG](https://raw.githubusercontent.com/TheDMsCodex/Dungeons-Warcraft/main/Images/Classes/Warrior%20-%20Night%20Elf%20Orc%20Pandaren%20Battle%20v3%20-%20Night.png) |
 | Night Elf — selected character | [Character](<Images/Races/Characters/Night Elf.png>) | [Raw PNG](https://raw.githubusercontent.com/TheDMsCodex/Dungeons-Warcraft/main/Images/Races/Characters/Night%20Elf.png) |
@@ -25,6 +29,7 @@ Published image assets for The DM's Codex Dungeons & Warcraft project. These dir
 - Images/Covers — accepted cover illustrations.
 - Images/Environments — accepted environments and landscapes.
 - Images/Classes — accepted class illustrations and battle scenes.
+- Images/Monsters — user-selected creature and companion illustrations.
 - Images/Races — accepted species illustration exports when explicitly published.
 - Images/Races/Characters — user-selected race character images, including Night Elf, Orc, Pandaren, Troll, Tauren and Draenei.
 - Images/Branding — new branding exports; existing logo paths above remain unchanged.
